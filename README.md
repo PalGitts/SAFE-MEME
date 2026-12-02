@@ -20,11 +20,6 @@ _Indian Institute of Technology Delhi &nbsp;·&nbsp; Aalto University_
 
 </div>
 
-<p align="center">
-  <img src="assets/overview.png" width="880"><br>
-  <em>SAFE-MEME detects fine-grained hate in memes via (a) Q&amp;A-style reasoning and (b) hierarchical categorization (Figure 1).</em>
-</p>
-
 > ⚠️ **Content warning:** This repository studies hateful content and contains examples that some
 > readers may find offensive. The material is provided solely for research purposes.
 
