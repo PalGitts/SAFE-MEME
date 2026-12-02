@@ -9,7 +9,7 @@ Download unit_modules from - https://drive.google.com/drive/folders/1PWESNhZIDa1
 
 CUDA_VISIBLE_DEVICES=0 python3 main_trainUnitModels.py    --full_FT YES     --img_type vit     --execution_mode  trainAllQueryGen     --user_msg rationale     --epoch 50 --lr 5e-5 --output_len 128     --use_caption --use_generate --prompt_format QCM-E     --output_dir experiments     --final_eval
 
-* 	Stage 1: Kindly use the following command to train the response generation module: trainAllQueryGen_1Q1A
+* 	Stage 2: Kindly use the following command to train the response generation module: trainAllQueryGen_1Q1A
 
 CUDA_VISIBLE_DEVICES=0 python3 main_trainUnitModels.py    --full_FT YES     --img_type vit     --execution_mode  trainAllQueryGen_1Q1A     --user_msg rationale     --epoch 50 --lr 5e-5 --output_len 85     --use_caption --use_generate --prompt_format QCM-E     --output_dir experiments     --final_eval
 
@@ -17,7 +17,7 @@ CUDA_VISIBLE_DEVICES=0 python3 main_trainUnitModels.py    --full_FT YES     --im
 # Evaluating SAFE-MEME:
 #
 
-* 	For evaluation of the MGS datset, use pipe_testUnitModelsOutputGen, and utils_dataTestUnitModels.py
+* 	For evaluation of the MGS dataset, use pipe_testUnitModelsOutputGen, and utils_dataTestUnitModels.py
 * 	Kindly use VIT_T5Base_FullFT_trainAllQueryGen (checkpoint-9350) and VIT_T5Base_FullFT_trainAllQueryGen_1Q1A (checkpoint-43450)
 * 	Stage 1: Kindly use the following command to generate the set of queries.
 
@@ -31,7 +31,7 @@ CUDA_VISIBLE_DEVICES=0 python3 pipe_testUnitModelsOutputGen.py         --executi
 
 ###
 
-* 	For evaluation of the DatasetB-Confounder datset, use utils_dataTestUnitModels_confounder.py
+* 	For evaluation of the DatasetB-Confounder dataset, use utils_dataTestUnitModels_confounder.py
 * 	Stage 1: Kindly use the following command to generate the set of queries.
 
 CUDA_VISIBLE_DEVICES=0 python3 pipe_testUnitModelsOutputGen_confounder.py         --execution_mode  testAllQueryGen         --img_type vit         --output_len 128         --full_FT YES         --user_msg rationale         --epoch 50         --lr 5e-5         --use_caption         --use_generate         --prompt_format QCM-E         --output_dir experiments         --final_eval
