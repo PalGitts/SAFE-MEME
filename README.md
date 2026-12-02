@@ -109,6 +109,8 @@ datasets/
 
 All memes were sourced from publicly accessible web pages and contain no user information.
 
+> 📧 **For access to the MHS and MHS-Con images, please email [eez228472@iitd.ac.in](mailto:eez228472@iitd.ac.in).**
+
 ---
 
 ## Repository Structure
